@@ -29,8 +29,8 @@
 #>
 & {
     # Pins (tools\New-ReleasePackage.ps1)
-    $KitVersion   = '2.15.1'
-    $KitSha256    = '2DFB07191F48E64120CF084843B9CDADBE19A573ECD2C7823A7091E1F8872239'
+    $KitVersion   = '2.15.2'
+    $KitSha256    = '868F073A865371B49B93AD4CCC6AD137CEBAEC0B6FF0777C9F1AE2742C9F958E'
 
     # Host settings
     $BootstrapUrl   = 'https://raw.githubusercontent.com/mstanton/cso-moot/main/launch.ps1'
